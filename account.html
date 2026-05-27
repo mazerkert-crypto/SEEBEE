@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - SEEBEE</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ==================== ШАПКА ==================== -->
+<nav class="navbar navbar-expand-lg fixed-top bg-dark" data-bs-theme="dark">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.36726 1.28689L12.0146 3.91889M17.9854 3.91889L20.6327 1.28689M10.7754 8.28689V6.88689C10.7754 5.77298 11.2205 4.7047 12.0128 3.91704C12.805 3.12939 13.8796 2.68689 15 2.68689C16.1204 2.68689 17.195 3.12939 17.9872 3.91704C18.7795 4.7047 19.2246 5.77298 19.2246 6.88689V8.28689M8.74766 15.2869H21.2383M8.66317 22.2869H21.3368M5.14271 8.28689C4.44983 8.30024 3.77089 8.48285 3.16575 8.81862C2.5606 9.15439 2.04784 9.63301 1.67265 10.2123C1.29747 10.7916 1.07139 11.4537 1.01434 12.1404C0.957291 12.827 1.07103 13.5171 1.34552 14.1497C1.62002 14.7823 2.04684 15.3381 2.58837 15.768C3.12989 16.198 3.76949 16.4889 4.45078 16.6151C5.13206 16.7412 5.83411 16.6989 6.49504 16.4917C7.15597 16.2845 7.75548 15.9188 8.24071 15.4269C10.9163 12.4869 15 8.28689 15 8.28689C15 8.28689 19.0837 12.4869 21.7593 15.4269C22.2445 15.9188 22.844 16.2845 23.505 16.4917C24.1659 16.6989 24.8679 16.7412 25.5492 16.6151C26.2305 16.4889 26.8701 16.198 27.4116 15.768C27.9532 15.3381 28.38 14.7823 28.6545 14.1497C28.929 13.5171 29.0427 12.827 28.9857 12.1404C28.9286 11.4537 28.7025 10.7916 28.3273 10.2123C27.9522 9.63301 27.4394 9.15439 26.8343 8.81862C26.2291 8.48285 25.5502 8.30024 24.8573 8.28689H5.14271Z" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19.9286 13.4669C21.196 14.7269 21.9001 16.4069 22.0409 18.0869C22.0409 26.2069 15 29.2869 15 29.2869C15 29.2869 7.95908 26.2069 7.95908 18.0869C8.09989 16.4069 8.80399 14.7269 10.0714 13.4669" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="text-warning fw-bold fs-4">SEEBEE</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link" href="tariffs.html">Тарифы</a></li>
+                <li class="nav-item"><a class="nav-link" href="roaming.html">Роуминг</a></li>
+                <li class="nav-item"><a class="nav-link" href="support.html">Поддержка</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+            </ul>
+            <a href="account.html" class="btn btn-warning rounded-3 ms-lg-3 px-3 py-2 fw-bold">
+                <i class="fas fa-user"></i> Личный кабинет
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- ==================== ЛИЧНЫЙ КАБИНЕТ ==================== -->
+<section class="bg-light py-5 mt-5">
+    <div class="container py-4">
+        <div class="row g-4">
+            
+            <!-- Боковое меню -->
+            <div class="col-lg-3">
+                <div class="card shadow-sm border-0 sticky-top" style="top: 100px;">
+                    <div class="card-body">
+                        <h3 class="fs-4 fw-bold pb-2 mb-3 border-bottom border-warning">Меню</h3>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><a href="account.html" class="d-flex align-items-center gap-2 text-dark text-decoration-none py-2 px-3 rounded-3 bg-warning fw-bold"><i class="fas fa-home"></i> Обзор</a></li>
+                            <li class="mb-2"><a href="account/payments.html" class="d-flex align-items-center gap-2 text-secondary text-decoration-none py-2 px-3 rounded-3 hover-bg-light"><i class="fas fa-money-bill-wave"></i> Платежи</a></li>
+                            <li class="mb-2"><a href="account/statistics.html" class="d-flex align-items-center gap-2 text-secondary text-decoration-none py-2 px-3 rounded-3 hover-bg-light"><i class="fas fa-chart-line"></i> Статистика</a></li>
+                            <li class="mb-2"><a href="account/settings.html" class="d-flex align-items-center gap-2 text-secondary text-decoration-none py-2 px-3 rounded-3 hover-bg-light"><i class="fas fa-cog"></i> Настройки</a></li>
+                            <li class="mb-2"><a href="account/services.html" class="d-flex align-items-center gap-2 text-secondary text-decoration-none py-2 px-3 rounded-3 hover-bg-light"><i class="fas fa-phone"></i> Услуги</a></li>
+                            <li class="mb-2"><a href="account/help.html" class="d-flex align-items-center gap-2 text-secondary text-decoration-none py-2 px-3 rounded-3 hover-bg-light"><i class="fas fa-question-circle"></i> Помощь</a></li>
+                            <li class="mt-3 pt-2 border-top"><a href="#" class="d-flex align-items-center gap-2 text-danger text-decoration-none py-2 px-3 rounded-3"><i class="fas fa-sign-out-alt"></i> Выйти</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Основной контент -->
+            <div class="col-lg-9">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        
+                        <!-- Шапка с балансом -->
+                        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom">
+                            <h2 class="fs-1 fw-bold mb-0">Добро пожаловать, Алексей!</h2>
+                            <div class="bg-warning px-4 py-2 rounded-4 fw-bold fs-5 mt-2 mt-sm-0">Баланс: 450 ₽</div>
+                        </div>
+                        
+                        <!-- Номер телефона -->
+                        <div class="mb-4">
+                            <h3 class="fs-4 fw-bold">Ваш номер: +7 (900) 123-45-67</h3>
+                        </div>
+                        
+                        <!-- Информационные карточки -->
+                        <div class="row g-3 mb-5">
+                            <div class="col-md-4">
+                                <div class="bg-light rounded-3 p-3 text-center">
+                                    <h4 class="fs-6 text-secondary mb-2">Ваш тариф</h4>
+                                    <p class="fs-4 fw-bold mb-0">Улучшенный</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="bg-light rounded-3 p-3 text-center">
+                                    <h4 class="fs-6 text-secondary mb-2">Остаток интернета</h4>
+                                    <p class="fs-4 fw-bold mb-0">23.5 ГБ из 40 ГБ</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="bg-light rounded-3 p-3 text-center">
+                                    <h4 class="fs-6 text-secondary mb-2">Остаток минут</h4>
+                                    <p class="fs-4 fw-bold mb-0">187 из 300</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Доступные услуги -->
+                        <h3 class="fs-3 fw-bold mb-4">Доступные услуги</h3>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="card h-100 shadow-sm border-0">
+                                    <div class="card-body">
+                                        <h4 class="fs-5 fw-bold mb-2">Дополнительный интернет</h4>
+                                        <p class="text-secondary mb-3">+10 ГБ интернета на 30 дней за 150 ₽</p>
+                                        <a href="#" class="btn btn-dark btn-sm rounded-pill px-4">Подключить</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card h-100 shadow-sm border-0">
+                                    <div class="card-body">
+                                        <h4 class="fs-5 fw-bold mb-2">Международные звонки</h4>
+                                        <p class="text-secondary mb-3">100 минут в любую страну за 200 ₽/мес</p>
+                                        <a href="#" class="btn btn-dark btn-sm rounded-pill px-4">Подключить</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card h-100 shadow-sm border-0">
+                                    <div class="card-body">
+                                        <h4 class="fs-5 fw-bold mb-2">Антиспам</h4>
+                                        <p class="text-secondary mb-3">Защита от спама и мошенников за 50 ₽/мес</p>
+                                        <a href="#" class="btn btn-dark btn-sm rounded-pill px-4">Подключить</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card h-100 shadow-sm border-0">
+                                    <div class="card-body">
+                                        <h4 class="fs-5 fw-bold mb-2">Музыка без границ</h4>
+                                        <p class="text-secondary mb-3">Безлимитный доступ к музыке за 99 ₽/мес</p>
+                                        <a href="#" class="btn btn-dark btn-sm rounded-pill px-4">Подключить</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ПОДВАЛ ==================== -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.36726 1.28689L12.0146 3.91889M17.9854 3.91889L20.6327 1.28689M10.7754 8.28689V6.88689C10.7754 5.77298 11.2205 4.7047 12.0128 3.91704C12.805 3.12939 13.8796 2.68689 15 2.68689C16.1204 2.68689 17.195 3.12939 17.9872 3.91704C18.7795 4.7047 19.2246 5.77298 19.2246 6.88689V8.28689M8.74766 15.2869H21.2383M8.66317 22.2869H21.3368M5.14271 8.28689C4.44983 8.30024 3.77089 8.48285 3.16575 8.81862C2.5606 9.15439 2.04784 9.63301 1.67265 10.2123C1.29747 10.7916 1.07139 11.4537 1.01434 12.1404C0.957291 12.827 1.07103 13.5171 1.34552 14.1497C1.62002 14.7823 2.04684 15.3381 2.58837 15.768C3.12989 16.198 3.76949 16.4889 4.45078 16.6151C5.13206 16.7412 5.83411 16.6989 6.49504 16.4917C7.15597 16.2845 7.75548 15.9188 8.24071 15.4269C10.9163 12.4869 15 8.28689 15 8.28689C15 8.28689 19.0837 12.4869 21.7593 15.4269C22.2445 15.9188 22.844 16.2845 23.505 16.4917C24.1659 16.6989 24.8679 16.7412 25.5492 16.6151C26.2305 16.4889 26.8701 16.198 27.4116 15.768C27.9532 15.3381 28.38 14.7823 28.6545 14.1497C28.929 13.5171 29.0427 12.827 28.9857 12.1404C28.9286 11.4537 28.7025 10.7916 28.3273 10.2123C27.9522 9.63301 27.4394 9.15439 26.8343 8.81862C26.2291 8.48285 25.5502 8.30024 24.8573 8.28689H5.14271Z" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M19.9286 13.4669C21.196 14.7269 21.9001 16.4069 22.0409 18.0869C22.0409 26.2069 15 29.2869 15 29.2869C15 29.2869 7.95908 26.2069 7.95908 18.0869C8.09989 16.4069 8.80399 14.7269 10.0714 13.4669" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="text-warning fw-bold fs-5">SEEBEE</span>
+                </div>
+                <p class="text-white-50">Современный мобильный оператор с лучшими условиями для клиентов</p>
+            </div>
+            
+            <div class="col-md-6 col-lg-2">
+                <h5 class="text-warning mb-3">Меню</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="tariffs.html" class="text-white-50 text-decoration-none">Тарифы</a></li>
+                    <li class="mb-2"><a href="roaming.html" class="text-white-50 text-decoration-none">Роуминг</a></li>
+                    <li class="mb-2"><a href="support.html" class="text-white-50 text-decoration-none">Поддержка</a></li>
+                    <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">О нас</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <h5 class="text-warning mb-3">Контакты</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-phone text-warning me-2"></i> +7 (XXX) XXX-XX-XX</li>
+                    <li class="mb-2"><i class="fas fa-envelope text-warning me-2"></i> info@seebee.ru</li>
+                    <li class="mb-2"><i class="fas fa-map-marker-alt text-warning me-2"></i> Печора, ул. Социалистическая, 3</li>
+                </ul>
+            </div>
+        </div>
+        
+        <hr class="mt-4 opacity-25">
+        
+        <div class="text-center text-white-50 small">
+            <p class="mb-2">
+                Продолжая использовать наш сайт, вы даете согласие на обработку файлов cookie в соответствии с Политикой Компаний Группы SEEBEE в области использования файлов cookie, использование рекомендательных
+                технологий, а также соглашаетесь с Политикой обработки и защиты персональных данных и Правилами пользования личным кабинетом. | Оплата и доставка.
+            </p>
+            <p class="mb-0">18+ © SEEBEE Россия, 2025</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Небольшой кастом для ховера пунктов меню (только для user experience, можно удалить) -->
+<style>
+    .hover-bg-light:hover {
+        background-color: #f8f9fa;
+    }
+</style>
+</body>
+</html>

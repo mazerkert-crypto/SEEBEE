@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEEBEE - Мобильный оператор</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Bootstrap 5 CSS (только он, без кастомных стилей) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <style>
+        :root {
+            --bs-body-font-family: 'Manrope', sans-serif;
+            --bs-font-sans-serif: var(--bs-body-font-family);
+        }
+    </style>
+
+<!-- ==================== ШАПКА (Bootstrap Navbar) ==================== -->
+<nav class="navbar navbar-expand-lg fixed-top bg-dark" data-bs-theme="dark">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.36726 1.28689L12.0146 3.91889M17.9854 3.91889L20.6327 1.28689M10.7754 8.28689V6.88689C10.7754 5.77298 11.2205 4.7047 12.0128 3.91704C12.805 3.12939 13.8796 2.68689 15 2.68689C16.1204 2.68689 17.195 3.12939 17.9872 3.91704C18.7795 4.7047 19.2246 5.77298 19.2246 6.88689V8.28689M8.74766 15.2869H21.2383M8.66317 22.2869H21.3368M5.14271 8.28689C4.44983 8.30024 3.77089 8.48285 3.16575 8.81862C2.5606 9.15439 2.04784 9.63301 1.67265 10.2123C1.29747 10.7916 1.07139 11.4537 1.01434 12.1404C0.957291 12.827 1.07103 13.5171 1.34552 14.1497C1.62002 14.7823 2.04684 15.3381 2.58837 15.768C3.12989 16.198 3.76949 16.4889 4.45078 16.6151C5.13206 16.7412 5.83411 16.6989 6.49504 16.4917C7.15597 16.2845 7.75548 15.9188 8.24071 15.4269C10.9163 12.4869 15 8.28689 15 8.28689C15 8.28689 19.0837 12.4869 21.7593 15.4269C22.2445 15.9188 22.844 16.2845 23.505 16.4917C24.1659 16.6989 24.8679 16.7412 25.5492 16.6151C26.2305 16.4889 26.8701 16.198 27.4116 15.768C27.9532 15.3381 28.38 14.7823 28.6545 14.1497C28.929 13.5171 29.0427 12.827 28.9857 12.1404C28.9286 11.4537 28.7025 10.7916 28.3273 10.2123C27.9522 9.63301 27.4394 9.15439 26.8343 8.81862C26.2291 8.48285 25.5502 8.30024 24.8573 8.28689H5.14271Z" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19.9286 13.4669C21.196 14.7269 21.9001 16.4069 22.0409 18.0869C22.0409 26.2069 15 29.2869 15 29.2869C15 29.2869 7.95908 26.2069 7.95908 18.0869C8.09989 16.4069 8.80399 14.7269 10.0714 13.4669" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="text-warning fw-bold fs-4">SEEBEE</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link" href="tariffs.html">Тарифы</a></li>
+                <li class="nav-item"><a class="nav-link" href="roaming.html">Роуминг</a></li>
+                <li class="nav-item"><a class="nav-link" href="support.html">Поддержка</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+            </ul>
+            <a href="account.html" class="btn btn-warning rounded-3 ms-lg-3 px-3 py-2 fw-bold">
+                <i class="fas fa-user"></i> Личный кабинет
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- ==================== ГЛАВНЫЙ БАННЕР ==================== -->
+<section class="bg-warning bg-gradient py-5 mt-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 text-center text-lg-start">
+                <h1 class="display-3 fw-bold mb-4">SEEBEE - связь без границ</h1>
+                <p class="lead mb-4">
+                    Безлимитные звонки, интернет от 300 ₽/мес<br>
+                    Роуминг в 50 странах.<br>
+                    Подключитесь онлайн — и получите 100 ГБ в подарок!
+                </p>
+                <a href="tariffs.html" class="btn btn-dark btn-lg rounded-pill px-4">Подобрать тариф</a>
+            </div>
+            <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                <img src="images/hero-laptop.png" alt="Ноутбук SEEBEE" class="width: 500px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ТАРИФЫ ==================== -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Выберите свой тариф</h2>
+            <div class="border-bottom border-warning w-25 mx-auto mt-2"></div>
+        </div>
+        
+        <div class="row justify-content-center g-4">
+            <!-- Базовый тариф -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title">Базовый</h3>
+                        <div class="display-6 fw-bold my-3">500 ₽<small class="fs-6">/мес</small></div>
+                        <ul class="list-unstyled text-start mt-4">
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Гигабайты - 15</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Минуты - 100</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> SMS - 50</li>
+                        </ul>
+                        <a href="tariffs.html" class="btn btn-outline-dark rounded-pill px-4 mt-3">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Улучшенный тариф -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-warning">
+                    <div class="card-body text-center">
+                        <h3 class="card-title">Улучшенный</h3>
+                        <div class="display-6 fw-bold my-3">999 ₽<small class="fs-6">/мес</small></div>
+                        <ul class="list-unstyled text-start mt-4">
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Гигабайты - 40</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Минуты - 300</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> SMS - 150</li>
+                        </ul>
+                        <a href="tariffs.html" class="btn btn-warning rounded-pill px-4 mt-3">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Премиум тариф -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title">Премиум</h3>
+                        <div class="display-6 fw-bold my-3">1499 ₽<small class="fs-6">/мес</small></div>
+                        <ul class="list-unstyled text-start mt-4">
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Гигабайты - 65</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Минуты - 500</li>
+                            <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> SMS - 250</li>
+                        </ul>
+                        <a href="tariffs.html" class="btn btn-outline-dark rounded-pill px-4 mt-3">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ПРЕИМУЩЕСТВА ==================== -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Почему мы?</h2>
+            <div class="border-bottom border-warning w-25 mx-auto mt-2"></div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 text-center border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-wifi text-warning display-4 mb-3"></i>
+                        <h5 class="fw-bold">Безлимитный интернет</h5>
+                        <p class="text-secondary">Наслаждайтесь быстрым интернетом без ограничений на всех тарифах</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 text-center border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-percentage text-warning display-4 mb-3"></i>
+                        <h5 class="fw-bold">Кэшбэк 10%</h5>
+                        <p class="text-secondary">Возвращаем часть средств за каждый платеж на ваш счет</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 text-center border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-headset text-warning display-4 mb-3"></i>
+                        <h5 class="fw-bold">Поддержка 24/7</h5>
+                        <p class="text-secondary">Наши операторы всегда на связи и готовы помочь в любое время</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 text-center border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-globe text-warning display-4 mb-3"></i>
+                        <h5 class="fw-bold">Роуминг по всему миру</h5>
+                        <p class="text-secondary">Выгодные тарифы для путешествий в 50 странах мира</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ОТЗЫВЫ ==================== -->
+<section class="bg-warning bg-gradient py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-dark">Отзывы клиентов</h2>
+            <div class="border-bottom border-dark w-25 mx-auto mt-2"></div>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Отзыв 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="images/aleksey.png" class="rounded-circle" width="50" height="50" alt="Алексей">
+                            <div class="fw-bold">Алексей</div>
+                        </div>
+                        <p class="card-text fst-italic">
+                            Пользуюсь тарифом «Улучшенный» уже полгода — удобно, что можно делиться гигабайтами с
+                            женой и ребенком. Подключили за 10 минут в офисе, менеджер всё объяснил. Из минусов — в
+                            деревне у родителей ловит слабее, но это проблема всех операторов.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Отзыв 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="images/david.png" class="rounded-circle" width="50" height="50" alt="Давид">
+                            <div class="fw-bold">Давид</div>
+                        </div>
+                        <p class="card-text fst-italic">
+                            Работаю удалённо, поэтому купил безлимит на интернет. Цена адекватная, роуминг в Турции не
+                            подвёл. Единственное — хотелось бы больше тарифов с международными звонками. В целом —
+                            лучший оператор за последние 5 лет!
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Отзыв 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="images/maria.png" class="rounded-circle" width="50" height="50" alt="Мария">
+                            <div class="fw-bold">Мария</div>
+                        </div>
+                        <p class="card-text fst-italic">
+                            Выбрала SEEBEE из-за кэшбэка за платежи. Месяц тестила — интернет быстрый, но иногда в
+                            метро пропадает сигнал. Зато поддержка отвечает быстро, даже ночью! Советую тем, кто
+                            любит копить бонусы.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== КОНТАКТЫ ==================== -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Остались вопросы?</h2>
+            <div class="border-bottom border-warning w-25 mx-auto mt-2"></div>
+        </div>
+        
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label fw-bold">Имя:</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="phone" class="form-label fw-bold">Телефон:</label>
+                        <input type="tel" id="phone" class="form-control" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">Email:</label>
+                        <input type="email" id="email" class="form-control">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="question" class="form-label fw-bold">Ваш вопрос:</label>
+                        <textarea id="question" class="form-control" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-warning px-4 py-2 fw-bold rounded-pill">Отправить</button>
+                </form>
+            </div>
+            
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4">Наши плюсы</h3>
+                <ul class="list-unstyled">
+                    <li class="mb-4 d-flex gap-3">
+                        <i class="fas fa-clock text-warning fs-4"></i>
+                        <div>
+                            <strong>Мы всегда онлайн</strong>
+                            <p class="text-secondary mb-0">Работаем без выходных и праздников</p>
+                        </div>
+                    </li>
+                    <li class="mb-4 d-flex gap-3">
+                        <i class="fas fa-comments text-warning fs-4"></i>
+                        <div>
+                            <strong>Мгновенный онлайн-чат</strong>
+                            <p class="text-secondary mb-0">Ответим на ваш вопрос в течение минуты</p>
+                        </div>
+                    </li>
+                    <li class="mb-4 d-flex gap-3">
+                        <i class="fas fa-user-tie text-warning fs-4"></i>
+                        <div>
+                            <strong>Личный менеджер для бизнеса</strong>
+                            <p class="text-secondary mb-0">Персональное сопровождение корпоративных клиентов</p>
+                        </div>
+                    </li>
+                    <li class="mb-4 d-flex gap-3">
+                        <i class="fas fa-shield-alt text-warning fs-4"></i>
+                        <div>
+                            <strong>Прозрачность</strong>
+                            <p class="text-secondary mb-0">Никаких скрытых платежей и условий</p>
+                        </div>
+                    </li>
+                    <li class="mb-4 d-flex gap-3">
+                        <i class="fas fa-reply text-warning fs-4"></i>
+                        <div>
+                            <strong>Обратная связь в 1 клик</strong>
+                            <p class="text-secondary mb-0">Решаем любые вопросы максимально быстро</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ПОДВАЛ ==================== -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.36726 1.28689L12.0146 3.91889M17.9854 3.91889L20.6327 1.28689M10.7754 8.28689V6.88689C10.7754 5.77298 11.2205 4.7047 12.0128 3.91704C12.805 3.12939 13.8796 2.68689 15 2.68689C16.1204 2.68689 17.195 3.12939 17.9872 3.91704C18.7795 4.7047 19.2246 5.77298 19.2246 6.88689V8.28689M8.74766 15.2869H21.2383M8.66317 22.2869H21.3368M5.14271 8.28689C4.44983 8.30024 3.77089 8.48285 3.16575 8.81862C2.5606 9.15439 2.04784 9.63301 1.67265 10.2123C1.29747 10.7916 1.07139 11.4537 1.01434 12.1404C0.957291 12.827 1.07103 13.5171 1.34552 14.1497C1.62002 14.7823 2.04684 15.3381 2.58837 15.768C3.12989 16.198 3.76949 16.4889 4.45078 16.6151C5.13206 16.7412 5.83411 16.6989 6.49504 16.4917C7.15597 16.2845 7.75548 15.9188 8.24071 15.4269C10.9163 12.4869 15 8.28689 15 8.28689C15 8.28689 19.0837 12.4869 21.7593 15.4269C22.2445 15.9188 22.844 16.2845 23.505 16.4917C24.1659 16.6989 24.8679 16.7412 25.5492 16.6151C26.2305 16.4889 26.8701 16.198 27.4116 15.768C27.9532 15.3381 28.38 14.7823 28.6545 14.1497C28.929 13.5171 29.0427 12.827 28.9857 12.1404C28.9286 11.4537 28.7025 10.7916 28.3273 10.2123C27.9522 9.63301 27.4394 9.15439 26.8343 8.81862C26.2291 8.48285 25.5502 8.30024 24.8573 8.28689H5.14271Z" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M19.9286 13.4669C21.196 14.7269 21.9001 16.4069 22.0409 18.0869C22.0409 26.2069 15 29.2869 15 29.2869C15 29.2869 7.95908 26.2069 7.95908 18.0869C8.09989 16.4069 8.80399 14.7269 10.0714 13.4669" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="text-warning fw-bold fs-5">SEEBEE</span>
+                </div>
+                <p class="text-white-50">Современный мобильный оператор с лучшими условиями для клиентов</p>
+            </div>
+            
+            <div class="col-md-6 col-lg-2">
+                <h5 class="text-warning mb-3">Меню</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#tariffs" class="text-white-50 text-decoration-none">Тарифы</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Роуминг</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Поддержка</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">О нас</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <h5 class="text-warning mb-3">Контакты</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-phone text-warning me-2"></i> +7 (XXX) XXX-XX-XX</li>
+                    <li class="mb-2"><i class="fas fa-envelope text-warning me-2"></i> info@seebee.ru</li>
+                    <li class="mb-2"><i class="fas fa-map-marker-alt text-warning me-2"></i> Печора, ул. Социалистическая, 3</li>
+                </ul>
+            </div>
+        </div>
+        
+        <hr class="mt-4 opacity-25">
+        
+        <div class="text-center text-white-50 small">
+            <p class="mb-2">
+                Продолжая использовать наш сайт, вы даете согласие на обработку файлов cookie в соответствии с Политикой Компаний Группы SEEBEE в области использования файлов cookie, использование рекомендательных
+                технологий, а также соглашаетесь с Политикой обработки и защиты персональных данных и Правилами пользования личным кабинетом. | Оплата и доставка.
+            </p>
+            <p class="mb-0">18+ © SEEBEE Россия, 2025</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
